@@ -1,0 +1,6 @@
+{
+  "name": "BatchGallery",
+  "description": "Fast native Android Gallery & Smart Batch Picker with chunked sharing, range selection, duplicate finder, and Media3 video player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
